@@ -1,0 +1,73 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+  min-height: 100vh;
+}
+
+.modern-card {
+  background: rgba(30, 41, 59, 0.65);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.modern-input {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  color: #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.modern-input::placeholder {
+  color: rgba(148, 163, 184, 0.6);
+}
+
+.modern-input:focus {
+  background: rgba(15, 23, 42, 0.85);
+  border-color: rgba(99, 102, 241, 0.5);
+  box-shadow: 0 0 12px rgba(99, 102, 241, 0.2);
+}
+
+.modern-btn {
+  transition: all 0.3s ease;
+  font-weight: 500;
+  background: rgba(99, 102, 241, 0.15);
+  color: #e2e8f0;
+}
+
+.modern-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(99, 102, 241, 0.24);
+}
+
+.modern-btn:active {
+  transform: translateY(0);
+}
+
+.table-row-hover {
+  transition: all 0.2s ease;
+}
+
+.table-row-hover:hover {
+  background: rgba(99, 102, 241, 0.08);
+}
+
+#product-tbody tr td {
+  vertical-align: middle;
+}
+
+.product-thumb {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 640px) {
+  header .max-w-6xl {
+    padding-bottom: 0.5rem;
+  }
+}
